@@ -1,6 +1,8 @@
 # Roost (beta)
 
-A music player window by Roose Digital for Mac and Windows. Play a song in your music app, and Roost adds a looping music video, moving lyrics, albums, search, an "Up next" queue and an edge light that follows the beat.
+**Website: [roost.roosedigital.com](https://roost.roosedigital.com)**
+
+A music player window by Roose Digital for Mac and Windows. Play a song in your music app, and Roost adds the music video (or the album's moving cover), lyrics that land word by word, albums, search across services, an "Up next" queue and an edge light that follows the beat. It updates itself.
 
 ## Download
 
@@ -24,7 +26,7 @@ Roost is free during the beta.
 
 ## What it works with
 
-- **Mac:** Spotify and Apple Music.
+- **Mac:** Spotify and Apple Music, plus YouTube Music, SoundCloud, Amazon Music and the Spotify and Apple Music web players in Chrome, Edge, Brave or Arc once you add Roost's browser extension (Roost shows you how).
 - **Windows:** Spotify, plus other players that appear in Windows' media controls, such as YouTube in a browser. Songs you pick in Roost play in Spotify, so install its desktop app and sign in.
 
 ## Known issues
@@ -39,7 +41,7 @@ Roost is free during the beta.
 
 Roost listens to your computer's sound to draw the waveform and light. The sound is never recorded and never leaves your computer.
 
-To find lyrics, videos and albums, Roost sends the names of songs, artists and albums, and anything you search for, to Apple, LRCLIB, Spotify and ListenBrainz.
+To find lyrics, videos and albums, Roost sends the names of songs, artists and albums, and anything you search for, to Apple, LRCLIB, Spotify and ListenBrainz. It also asks GitHub whether a newer version is out. The browser extension only runs on music sites and only talks to Roost on your computer. [Full privacy details](https://roost.roosedigital.com/privacy). It also asks GitHub whether a newer version is out.
 
 ## Problems or ideas
 
